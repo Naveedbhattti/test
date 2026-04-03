@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-2xl font-bold text-indigo-600">MyBrand</a>
+      <div class="hidden md:flex space-x-8 text-gray-600 font-medium">
+        <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+        <a href="#cta" class="hover:text-indigo-600 transition">Get Started</a>
+        <a href="#footer" class="hover:text-indigo-600 transition">Contact</a>
+      </div>
+      <a href="#cta" class="hidden md:inline-block bg-indigo-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-indigo-700 transition">
+        Sign Up Free
+      </a>
+      <!-- Mobile menu button -->
+      <button class="md:hidden text-gray-600 focus:outline-none" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-4 space-y-3 text-gray-700 font-medium">
+      <a href="#features" class="block hover:text-indigo-600">Features</a>
+      <a href="#cta" class="block hover:text-indigo-600">Get Started</a>
+      <a href="#footer" class="block hover:text-indigo-600">Contact</a>
+      <a href="#cta" class="block bg-indigo-600 text-white px-4 py-2 rounded-full text-center text-sm hover:bg-indigo-700">Sign Up Free</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-indigo-600 to-purple-700 text-white py-24 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        Build Something <span class="text-yellow-300">Amazing</span> Today
+      </h1>
+      <p class="text-lg md:text-xl text-indigo-100 mb-10">
+        A modern, fast, and responsive platform to help you launch your ideas with ease. No complexity — just results.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#cta" class="bg-yellow-400 text-gray-900 font-bold px-8 py-3 rounded-full text-lg hover:bg-yellow-300 transition">
+          Get Started Free
+        </a>
+        <a href="#features" class="border-2 border-white text-white font-semibold px-8 py-3 rounded-full text-lg hover:bg-white hover:text-indigo-700 transition">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Us?</h2>
+      <p class="text-gray-500 text-lg mb-14">Everything you need to get started — and nothing you don't.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <!-- Feature 1 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">⚡</div>
+          <h3 class="text-xl font-semibold mb-2">Lightning Fast</h3>
+          <p class="text-gray-500">Optimized for speed so your users never wait. Performance is a feature, not an afterthought.</p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">📱</div>
+          <h3 class="text-xl font-semibold mb-2">Fully Responsive</h3>
+          <p class="text-gray-500">Looks great on every device — phones, tablets, and desktops. Built mobile-first with Tailwind CSS.</p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">🔒</div>
+          <h3 class="text-xl font-semibold mb-2">Secure by Default</h3>
+          <p class="text-gray-500">Industry-standard security practices baked in from day one. Your data, your control.</p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">🎨</div>
+          <h3 class="text-xl font-semibold mb-2">Beautiful Design</h3>
+          <p class="text-gray-500">Clean, modern UI out of the box. Customize it to match your brand in minutes.</p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">🚀</div>
+          <h3 class="text-xl font-semibold mb-2">Easy to Deploy</h3>
+          <p class="text-gray-500">Single static HTML file — host it anywhere. No build tools, no servers, no hassle.</p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm hover:shadow-md transition">
+          <div class="text-indigo-600 text-5xl mb-4">🛠️</div>
+          <h3 class="text-xl font-semibold mb-2">Easy to Customize</h3>
+          <p class="text-gray-500">Built with Tailwind CSS utility classes. Change colors, fonts, spacing — all without touching a CSS file.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="cta" class="py-24 px-6 bg-indigo-600 text-white text-center">
+    <div class="max-w-2xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Get Started?</h2>
+      <p class="text-indigo-200 text-lg mb-10">
+        Join thousands of users already building with us. No credit card required.
+      </p>
+      <form class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto" onsubmit="return false;">
+        <input
+          type="email"
+          placeholder="Enter your email"
+          class="flex-1 px-5 py-3 rounded-full text-gray-800 text-base focus:outline-none focus:ring-4 focus:ring-yellow-400"
+        />
+        <button type="submit" class="bg-yellow-400 text-gray-900 font-bold px-8 py-3 rounded-full hover:bg-yellow-300 transition">
+          Sign Up Free
+        </button>
+      </form>
+      <p class="text-indigo-300 text-sm mt-4">No spam. Unsubscribe at any time.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="bg-gray-900 text-gray-400 py-12 px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <div>
+        <h3 class="text-white text-xl font-bold mb-3">MyBrand</h3>
+        <p class="text-sm leading-relaxed">Building the tools that help people build their dreams. Simple, fast, and beautiful.</p>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-white transition">Home</a></li>
+          <li><a href="#features" class="hover:text-white transition">Features</a></li>
+          <li><a href="#cta" class="hover:text-white transition">Get Started</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-3">Contact</h4>
+        <ul class="space-y-2 text-sm">
+          <li>📧 hello@mybrand.com</li>
+          <li>🐦 @mybrand</li>
+          <li>💼 LinkedIn / MyBrand</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="mt-10 text-center text-sm text-gray-600 border-t border-gray-800 pt-6">
+      © 2026 MyBrand. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
