@@ -1,22 +1,46 @@
-# Todo List App
+# To-Do List Application in Python
 
-A simple command-line todo list app written in Python.
+A simple command-line to-do list application built in Python.
+
+## Features
+
+- ✅ **Add tasks** — Create new tasks with a title
+- 📋 **View all tasks** — See all your tasks with status and creation date
+- ✅ **Mark tasks as completed** — Check off finished tasks
+- 🗑️ **Delete tasks** — Remove tasks you no longer need
+- 💾 **Persistence** — Tasks are automatically saved to `tasks.json`
 
 ## Usage
 
 ```bash
-python todo.py add "Buy groceries"
-python todo.py list
-python todo.py done 1
-python todo.py delete 1
+python todo.py
 ```
 
-## Commands
+Follow the interactive menu:
 
-| Command | Description |
-|---------|-------------|
-| `add <task>` | Add a new todo item |
-| `list` | List all todos |
-| `done <id>` | Mark a todo as complete |
-| `delete <id>` | Delete a todo |
-| `help` | Show help message |
+```
+🗒️  To-Do List Manager
+==============================
+  1. Add task
+  2. View all tasks
+  3. Mark task as completed
+  4. Delete task
+  5. Exit
+==============================
+```
+
+## File Structure
+
+```
+todo.py       # Main application
+tasks.json    # Auto-generated task storage (created on first run)
+```
+
+## Requirements
+
+- Python 3.6+
+- No external dependencies
+
+## ClickUp Task
+
+[86ex4uqdt — Create a To-Do List in Python from slack](https://app.clickup.com/t/86ex4uqdt)
